@@ -42,17 +42,40 @@ const themeColor = '#4d5a2c'; // token-lint-ignore (mirrors --color-brand-dark, 
     />
     <Font cssVariable="--font-body" preload />
     <Font cssVariable="--font-display-face" preload />
+    <script is:inline>
+      if (!CSS.supports('block-size: calc-size(auto, size * 1)')) {
+        // Enable scaling before the browser positions an initial fragment.
+        document.documentElement.dataset.siteScaleFallback = '';
+        document.addEventListener(
+          'DOMContentLoaded',
+          () => {
+            const frame = document.querySelector('.site-frame');
+            new ResizeObserver(([entry]) => {
+              frame.style.setProperty(
+                '--site-content-size',
+                `${entry.borderBoxSize[0].blockSize}px`,
+              );
+            }).observe(frame.firstElementChild, { box: 'border-box' });
+          },
+          { once: true },
+        );
+      }
+    </script>
   </head>
-  <body class="min-h-dvh flex flex-col">
+  <body>
     <a
       href="#main"
-      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-pill focus:bg-primary focus:px-4 focus:py-2 focus:text-white"
+      class="site-skip sr-only focus:not-sr-only focus:fixed focus:z-50 focus:rounded-pill focus:bg-primary focus:px-4 focus:py-2 focus:text-white"
       >{copy.nav.skip}</a
     >
     <Header locale={locale} path={path} />
-    <main id="main" class="flex-1" tabindex="-1">
-      <slot />
-    </main>
-    <Footer locale={locale} path={path} />
+    <div class="site-frame">
+      <div class="site-content flex flex-col">
+        <main id="main" class="flex-1" tabindex="-1">
+          <slot />
+        </main>
+        <Footer locale={locale} path={path} />
+      </div>
+    </div>
   </body>
 </html>

@@ -93,7 +93,9 @@ const check = 'M20 6 9 17l-5-5';
           </span>
         </div>
         <p class="mt-4 text-sm font-semibold text-muted">{d.brand}</p>
-        <h1 class="mt-1 text-h1 font-bold text-balance text-ink md:text-display">{text.title}</h1>
+        <h1 class="mt-1 text-h1 font-bold text-balance wrap-anywhere text-ink md:text-display">
+          {text.title}
+        </h1>
         <p class="mt-5 max-w-2xl text-lead text-pretty text-ink-soft">{text.summary}</p>
         {
           (mailto || whatsapp) && (
