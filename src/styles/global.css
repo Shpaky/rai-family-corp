@@ -122,15 +122,17 @@
 }
 
 @layer components {
-  .site-header,
+  .site-header > .container-page,
   .site-content {
     scale: var(--site-scale);
     transform-origin: top center;
   }
   .site-header {
-    block-size: var(--site-header-size);
-    /* Scale the sticky element itself so it still sticks to the viewport top. */
-    margin-block-end: calc(var(--site-header-size) * (var(--site-scale) - 1));
+    block-size: calc(var(--site-header-size) * var(--site-scale));
+  }
+  .site-header > .container-page {
+    /* Keep the navigation at its original layout height before scaling. */
+    block-size: calc(var(--site-header-size) - 1px);
   }
   .site-frame {
     /* Transforms leave the original layout size in place. Reserve only the visible height. */
