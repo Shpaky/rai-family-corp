@@ -143,6 +143,12 @@
   .site-content {
     min-block-size: calc(100dvh - var(--site-header-size));
   }
+  .site-content :is(section, header):has(> .container-page) {
+    /* The frame clips the extra pixel so fractional scaling leaves no hairline at either edge. */
+    --section-gutter: calc(50% / var(--site-scale) - 50% + 1px);
+    margin-inline: calc(-1 * var(--section-gutter));
+    padding-inline: var(--section-gutter);
+  }
   .site-skip:focus {
     inset-block-start: calc(var(--spacing) * 3 * var(--site-scale));
     inset-inline-start: calc(
