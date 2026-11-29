@@ -73,6 +73,15 @@
 }
 
 @layer base {
+  :root {
+    --site-scale: 0.9;
+    --site-header-size: calc(var(--spacing) * 18 + 1px);
+  }
+  @supports not (block-size: calc-size(auto, size * 1)) {
+    html:not([data-site-scale-fallback]) {
+      --site-scale: 1;
+    }
+  }
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
@@ -109,6 +118,50 @@
       transition-duration: 0.001ms !important;
       scroll-behavior: auto !important;
     }
+  }
+}
+
+@layer components {
+  .site-header,
+  .site-content {
+    scale: var(--site-scale);
+    transform-origin: top center;
+  }
+  .site-header {
+    block-size: var(--site-header-size);
+    /* Scale the sticky element itself so it still sticks to the viewport top. */
+    margin-block-end: calc(var(--site-header-size) * (var(--site-scale) - 1));
+  }
+  .site-frame {
+    /* Transforms leave the original layout size in place. Reserve only the visible height. */
+    block-size: calc(var(--site-content-size) * var(--site-scale));
+    overflow: clip;
+    @supports (block-size: calc-size(auto, size * 1)) {
+      block-size: calc-size(auto, size * var(--site-scale));
+    }
+  }
+  .site-content {
+    min-block-size: calc(100dvh - var(--site-header-size));
+  }
+  .site-skip:focus {
+    inset-block-start: calc(var(--spacing) * 3 * var(--site-scale));
+    inset-inline-start: calc(
+      50% * (1 - var(--site-scale)) + var(--spacing) * 3 * var(--site-scale)
+    );
+    scale: var(--site-scale);
+    transform-origin: top left;
+  }
+  /* The modal is in the browser's top layer, outside the content transform. */
+  dialog:modal {
+    scale: var(--site-scale);
+    translate: 0 calc(50dvh * (var(--site-scale) - 1));
+  }
+}
+
+@layer utilities {
+  /* Fragment scrolling uses viewport coordinates, outside the content transform. */
+  .site-content .scroll-mt-20 {
+    scroll-margin-top: calc(var(--spacing) * 20 * var(--site-scale));
   }
 }
 

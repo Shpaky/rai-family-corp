@@ -153,6 +153,7 @@ const arrow =
     let dragging = false;
     let startX = 0;
     let startLeft = 0;
+    let scale = 1;
     const settle = () => {
       track.style.scrollSnapType = '';
       track.style.scrollBehavior = '';
@@ -170,10 +171,11 @@ const arrow =
       dragging = false;
       startX = e.clientX;
       startLeft = track.scrollLeft;
+      scale = Number(getComputedStyle(track).getPropertyValue('--site-scale'));
     });
     track.addEventListener('pointermove', (e) => {
       if (!pressed) return;
-      const dx = e.clientX - startX;
+      const dx = (e.clientX - startX) / scale;
       if (!dragging) {
         if (Math.abs(dx) <= DRAG) return;
         dragging = true;
