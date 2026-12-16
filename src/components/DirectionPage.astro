@@ -83,7 +83,7 @@ const check = 'M20 6 9 17l-5-5';
             <li aria-hidden="true">/</li>
             <li><a href={categoryUrl} class="hover:text-primary">{categoryName}</a></li>
             <li aria-hidden="true">/</li>
-            <li aria-current="page" class="text-ink-soft">{d.brand}</li>
+            <li aria-current="page" class="text-ink-soft">{d.brand || text.title}</li>
           </ol>
         </nav>
         <div class="mt-6 flex flex-wrap items-center gap-2">
@@ -92,8 +92,13 @@ const check = 'M20 6 9 17l-5-5';
             {copy.directions.status[d.status]}
           </span>
         </div>
-        <p class="mt-4 text-sm font-semibold text-muted">{d.brand}</p>
-        <h1 class="mt-1 text-h1 font-bold text-balance wrap-anywhere text-ink md:text-display">
+        {d.brand && <p class="mt-4 text-sm font-semibold text-muted">{d.brand}</p>}
+        <h1
+          class:list={[
+            'text-h1 font-bold text-balance wrap-anywhere text-ink md:text-display',
+            d.brand ? 'mt-1' : 'mt-4',
+          ]}
+        >
           {text.title}
         </h1>
         <p class="mt-5 max-w-2xl text-lead text-pretty text-ink-soft">{text.summary}</p>
@@ -147,7 +152,7 @@ const check = 'M20 6 9 17l-5-5';
 
       {
         text.products.length > 0 && (
-          <ul class="grid gap-4 sm:grid-cols-2">
+          <ul class:list={['grid gap-4', text.products.length > 1 && 'sm:grid-cols-2']}>
             {text.products.map((product) => (
               <li class="rounded-card border border-line bg-surface p-6">
                 <h2 class="text-h3 font-bold text-ink">{product.name}</h2>

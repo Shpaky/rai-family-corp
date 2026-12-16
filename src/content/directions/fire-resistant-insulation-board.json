@@ -1,0 +1,69 @@
+{
+  "order": 140,
+  "brand": "",
+  "category": "construction",
+  "status": "on-order",
+  "published": true,
+  "audiences": [],
+  "source": "Fire-resistant thermal insulation board",
+  "featured": false,
+  "manufacturer": null,
+  "howToBuy": {
+    "stockInIndia": false
+  },
+  "documents": [],
+  "i18n": {
+    "en": {
+      "title": "Fire-resistant insulation board for metallurgy",
+      "summary": "A mineral fibre board for thermal insulation and joint sealing in metallurgical equipment. Share the operating conditions with Rai to discuss your application.",
+      "body": [
+        "The board reduces heat transfer between media in metallurgical processes. To assess it for a particular installation, describe the equipment, the joint and the temperature during operation."
+      ],
+      "products": [
+        {
+          "name": "Mineral fibre board",
+          "text": "The same board can serve as thermal insulation and as a seal between adjoining parts. The figures below come from the product presentation."
+        }
+      ],
+      "forWhom": ["Metallurgical plants", "Maintenance teams", "Industrial insulation suppliers"],
+      "facts": [
+        "Thermal conductivity of 0.157 W/(m·K).",
+        "Density of 1000-1400 kg/m³.",
+        "Moisture content of up to 7%.",
+        "Loss on ignition of up to 15%."
+      ],
+      "keyFigures": ["0.157 W/(m·K)", "1000-1400 kg/m³"],
+      "howToBuy": {
+        "priceNote": "On request. Specify the application, board dimensions, thickness, operating temperature and quantity."
+      }
+    },
+    "ru": {
+      "title": "Огнестойкая теплоизоляционная плита для металлургии",
+      "summary": "Плита с минеральным волокном для теплоизоляции оборудования и уплотнения стыков в металлургии. Для подбора сообщите Rai условия эксплуатации.",
+      "body": [
+        "Плита снижает теплопередачу между средами в металлургических процессах. Чтобы оценить её применимость, опишите оборудование, конструкцию узла и температуру во время работы."
+      ],
+      "products": [
+        {
+          "name": "Плита с минеральным волокном",
+          "text": "Один и тот же материал используют для теплоизоляции и уплотнения стыков между деталями. Характеристики ниже приведены по данным презентации."
+        }
+      ],
+      "forWhom": [
+        "Металлургические предприятия",
+        "Службы технического обслуживания",
+        "Поставщики промышленной изоляции"
+      ],
+      "facts": [
+        "Теплопроводность 0,157 Вт/(м·К).",
+        "Плотность 1000-1400 кг/м³.",
+        "Влажность не более 7 %.",
+        "Потери при прокаливании не более 15 %."
+      ],
+      "keyFigures": ["0,157 Вт/(м·К)", "1000-1400 кг/м³"],
+      "howToBuy": {
+        "priceNote": "По запросу. Укажите назначение, размеры и толщину плиты, рабочую температуру и объём партии."
+      }
+    }
+  }
+}

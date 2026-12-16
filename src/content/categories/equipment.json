@@ -4,13 +4,13 @@
   "i18n": {
     "en": {
       "name": "Equipment",
-      "lead": "Russian construction and industrial equipment for Indian contractors and plants: spray units, vacuum and electron-beam systems.",
-      "description": "Russian construction and industrial equipment in India: spray units for PU foam and polyurea, electron-beam vacuum systems. Rai Family Corp."
+      "lead": "Spray units, vacuum and electron-beam systems for Indian contractors and plants, plus automated storage systems and mobile robots for warehouses and production lines.",
+      "description": "PU foam and polyurea spray units, electron-beam vacuum systems, warehouse automation and mobile robots for India. Rai Family Corp."
     },
     "ru": {
       "name": "Оборудование",
-      "lead": "Российское строительное и промышленное оборудование для индийских подрядчиков и заводов: установки напыления, вакуумные и электронно-лучевые системы.",
-      "description": "Российское строительное и промышленное оборудование в Индии: установки напыления ППУ и полимочевины, электронно-лучевые вакуумные системы."
+      "lead": "Установки напыления, вакуумные и электронно-лучевые системы для подрядчиков и заводов в Индии. Для автоматизации складов и цехов представлены системы хранения и мобильные роботы.",
+      "description": "Оборудование для Индии в каталоге Rai Family Corp. Установки напыления ППУ и полимочевины, электронно-лучевые вакуумные системы, автоматизация складов."
     }
   }
 }

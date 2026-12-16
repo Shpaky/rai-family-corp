@@ -1,0 +1,87 @@
+{
+  "order": 130,
+  "brand": "Semargl",
+  "category": "equipment",
+  "status": "on-order",
+  "published": true,
+  "audiences": [],
+  "source": "Semargl",
+  "featured": false,
+  "manufacturer": {
+    "name": "Semargl"
+  },
+  "howToBuy": {
+    "stockInIndia": false
+  },
+  "documents": [],
+  "i18n": {
+    "en": {
+      "title": "Semargl warehouse automation and mobile robots",
+      "summary": "Semargl builds automated storage systems and mobile robots that move loads between warehouses, picking stations and production lines.",
+      "body": [
+        "Semargl designs equipment for industrial automation and internal logistics. A plant storing sheet metal needs different handling equipment from a warehouse picking parts from bins. Start with the load and the route it follows."
+      ],
+      "products": [
+        {
+          "name": "ARSENAL",
+          "text": "Automated storage for sheet metal, tooling and parts. ARSENAL AS/RS uses stacker cranes. The B and M systems use vertical lifts."
+        },
+        {
+          "name": "TAGARKA",
+          "text": "Transport platforms move workpieces and heavy tooling across the shop floor. Payload depends on the model."
+        },
+        {
+          "name": "SHUTTLE 3D AGV",
+          "text": "A shuttle retrieves bins from racks and delivers them to a picking station or machine."
+        },
+        {
+          "name": "СЁМАБОТ",
+          "text": "Mobile robots transport bins, pallets or racks between workstations."
+        }
+      ],
+      "forWhom": ["Manufacturing plants", "Warehouse operators", "Systems integrators"],
+      "facts": [
+        "SHUTTLE 3D AGV has a shuttle payload of 50 kg and works with racks 2-14 m high.",
+        "СЁМАБОТ models have separate payload ratings of 50, 400, 1000, 1500 and 2000 kg."
+      ],
+      "keyFigures": ["SHUTTLE 3D payload, 50 kg", "SHUTTLE 3D racks, 2-14 m"],
+      "howToBuy": {
+        "priceNote": "On request. Include the load type, dimensions and weight, route, loads per hour and current warehouse management system."
+      }
+    },
+    "ru": {
+      "title": "Складские системы и мобильные роботы «Семаргл»",
+      "summary": "«Семаргл» выпускает автоматизированные системы хранения и роботов для перемещения грузов между складом, участком комплектации и производством.",
+      "body": [
+        "«Семаргл» разрабатывает оборудование для автоматизации производства и внутренней логистики. Для хранения листового металла и подачи ящиков с деталями на комплектацию нужны разные системы. При подборе важно учитывать груз и маршрут его перемещения."
+      ],
+      "products": [
+        {
+          "name": "ARSENAL",
+          "text": "Автоматизированное хранение листового металла, оснастки и деталей. В ARSENAL AS/RS работают краны-штабелёры, в системах B и M - вертикальные подъёмники."
+        },
+        {
+          "name": "TAGARKA",
+          "text": "Транспортные платформы перевозят заготовки и тяжёлую оснастку внутри цеха. Грузоподъёмность зависит от модели."
+        },
+        {
+          "name": "SHUTTLE 3D AGV",
+          "text": "Шаттл забирает ящики со стеллажей и подаёт их на участок комплектации или к станку."
+        },
+        {
+          "name": "СЁМАБОТ",
+          "text": "Мобильные роботы перевозят ящики, палеты или стеллажи между рабочими участками."
+        }
+      ],
+      "forWhom": ["Промышленные предприятия", "Складские комплексы", "Системные интеграторы"],
+      "facts": [
+        "Грузоподъёмность шаттла SHUTTLE 3D AGV составляет 50 кг, высота стеллажей системы - 2-14 м.",
+        "Для разных моделей СЁМАБОТ указана грузоподъёмность 50, 400, 1000, 1500 и 2000 кг."
+      ],
+      "keyFigures": ["Шаттл SHUTTLE 3D, 50 кг", "Стеллажи SHUTTLE 3D, 2-14 м"],
+      "howToBuy": {
+        "priceNote": "По запросу. Укажите тип, размеры и массу груза, маршрут, количество грузов в час и систему управления складом."
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "order": 150,
+  "brand": "Lebosol",
+  "category": "agro",
+  "status": "on-order",
+  "published": true,
+  "audiences": [],
+  "source": "Lebosol Dünger GmbH",
+  "featured": false,
+  "manufacturer": {
+    "name": "Lebosol Dünger GmbH",
+    "founded": 1989
+  },
+  "howToBuy": {
+    "stockInIndia": false
+  },
+  "documents": [],
+  "i18n": {
+    "en": {
+      "title": "Lebosol liquid and foliar fertilisers from Germany",
+      "summary": "Lebosol Dünger GmbH manufactures liquid fertilisers in Germany. The range includes foliar and NPK fertilisers for farms and agricultural distributors.",
+      "body": [
+        "Lebosol produces liquid fertilisers at its sites in Germany. For a farm or a regional distribution network, ask Rai Family Corp about the formulation you need and the pack sizes available for that product."
+      ],
+      "products": [
+        {
+          "name": "Foliar fertilisers",
+          "text": "Lebosol®-Silicon is an example of a foliar fertiliser. Plants absorb nutrients through the leaves."
+        },
+        {
+          "name": "NPK fertilisers",
+          "text": "Lebosol®-nutriplant® 36 is part of the NPK range, which combines nitrogen, phosphorus and potassium."
+        },
+        {
+          "name": "Organic farming",
+          "text": "The manufacturer lists Aminosol® in its range for organic farming."
+        }
+      ],
+      "forWhom": ["Farms", "Agricultural distributors", "Agrochemical suppliers"],
+      "facts": [
+        "Examples of smaller packs include 1 L bottles and 5 L and 10 L canisters.",
+        "Bulk packaging includes 600 L and 1000 L intermediate bulk containers (IBCs).",
+        "Pack sizes vary by product."
+      ],
+      "keyFigures": ["Made in Germany", "Founded in 1989"],
+      "howToBuy": {
+        "priceNote": "On request. Specify the crop, product, pack size, quantity and region."
+      }
+    },
+    "ru": {
+      "title": "Жидкие удобрения Lebosol из Германии",
+      "summary": "Lebosol Dünger GmbH производит в Германии жидкие удобрения, в том числе составы для листовой подкормки и комплексные NPK-удобрения.",
+      "body": [
+        "Lebosol выпускает удобрения на собственных предприятиях в Германии. Для закупки в хозяйство или региональную сеть укажите нужный состав и уточните у Rai Family Corp доступные для него варианты фасовки."
+      ],
+      "products": [
+        {
+          "name": "Листовые удобрения",
+          "text": "Lebosol®-Silicon относится к удобрениям для листовой подкормки. Растения получают питательные вещества через листья."
+        },
+        {
+          "name": "NPK-удобрения",
+          "text": "Lebosol®-nutriplant® 36 входит в линейку комплексных удобрений, содержащих азот, фосфор и калий."
+        },
+        {
+          "name": "Органическое земледелие",
+          "text": "Производитель относит Aminosol® к линейке для органического земледелия."
+        }
+      ],
+      "forWhom": ["Хозяйства", "Агродистрибьюторы", "Поставщики агрохимии"],
+      "facts": [
+        "Примеры мелкой фасовки - бутылки по 1 л и канистры по 5 и 10 л.",
+        "Для крупных объёмов предусмотрены контейнеры IBC на 600 и 1000 л.",
+        "Варианты фасовки зависят от конкретного продукта."
+      ],
+      "keyFigures": ["Производство в Германии", "Компания основана в 1989 году"],
+      "howToBuy": {
+        "priceNote": "По запросу. Укажите культуру, интересующий продукт, фасовку, количество и регион."
+      }
+    }
+  }
+}

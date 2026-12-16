@@ -13,6 +13,7 @@ import { t } from '@/i18n/utils';
 import {
   getCategoriesWithDirections,
   getDirections,
+  sortCatalog,
   type Category,
   type Direction,
 } from '@/lib/directions';
@@ -63,14 +64,15 @@ const all = groups.flatMap((g) => g.directions);
         '@context': 'https://schema.org',
         '@type': 'ItemList',
         name: props.category.data.i18n[locale].name,
-        itemListElement: groups
-          .find((g) => g.category.id === props.category.id)!
-          .directions.map((d, i) => ({
-            '@type': 'ListItem',
-            position: i + 1,
-            name: d.data.i18n[locale].title,
-            url: getAbsoluteLocaleUrl(locale, `directions/${d.id}/`),
-          })),
+        itemListElement: sortCatalog(
+          groups.find((g) => g.category.id === props.category.id)!.directions,
+          locale,
+        ).map((d, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: d.data.i18n[locale].title,
+          url: getAbsoluteLocaleUrl(locale, `directions/${d.id}/`),
+        })),
       }}
     >
       <DirectionsCatalog locale={locale} groups={groups} current={props.category} />
@@ -87,7 +89,9 @@ const all = groups.flatMap((g) => g.directions);
         '@type': 'Product',
         name: props.entry.data.i18n[locale].title,
         description: props.entry.data.i18n[locale].summary,
-        brand: { '@type': 'Brand', name: props.entry.data.brand },
+        ...(props.entry.data.brand
+          ? { brand: { '@type': 'Brand', name: props.entry.data.brand } }
+          : {}),
         ...(props.entry.data.manufacturer
           ? { manufacturer: { '@type': 'Organization', name: props.entry.data.manufacturer.name } }
           : {}),
