@@ -1,0 +1,16 @@
+{
+  "order": 50,
+  "tone": "warm",
+  "i18n": {
+    "en": {
+      "name": "Food products",
+      "lead": "Explore chocolate, wafers, biscuits and sweets for wholesale and retail. Ask Rai Family Corp about specific brands, pack sizes and case quantities for your stores.",
+      "description": "Confectionery for distributors and retailers in India. Ask Rai Family Corp about chocolate, wafers, biscuits and sweets by brand and pack size."
+    },
+    "ru": {
+      "name": "Продукты питания",
+      "lead": "Шоколад, вафли, печенье и конфеты для оптовиков, дистрибьюторов и торговых сетей. Уточните у Rai Family Corp ассортимент по маркам, фасовку и количество упаковок в коробке.",
+      "description": "Кондитерские изделия для дистрибьюторов и торговых сетей в Индии. Запросите у Rai Family Corp марки и фасовки шоколада, вафель, печенья и конфет."
+    }
+  }
+}

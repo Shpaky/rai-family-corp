@@ -1,0 +1,97 @@
+{
+  "order": 120,
+  "brand": "Uniconf",
+  "category": "food",
+  "status": "on-order",
+  "published": true,
+  "audiences": [],
+  "source": "Uniconf",
+  "featured": false,
+  "manufacturer": {
+    "name": "United Confectioners"
+  },
+  "howToBuy": {
+    "stockInIndia": false
+  },
+  "documents": [
+    {
+      "label": "Catalogue selection 2025 (EN)",
+      "url": "/docs/uniconf-confectionery/Uniconf-Selection-2025-en.pdf",
+      "type": "catalogue"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "title": "Uniconf chocolate, wafers and confectionery",
+      "summary": "United Confectioners offers chocolate bars, wafers, biscuits and sweets for distributors and retail chains. Ask Rai about specific brands and pack sizes.",
+      "body": [
+        "United Confectioners brings its brands together in the Uniconf export catalogue. Use the catalogue selection to compare flavours and pack sizes, then ask Rai Family Corp which items can be supplied to your city.",
+        "The quantities below describe the contents of a single case. Ask Rai to confirm the minimum order for the items you select."
+      ],
+      "products": [
+        {
+          "name": "Chocolate",
+          "text": "Alionka milk and dark chocolate bars and DARX dark chocolate, including a bar with 75% cocoa."
+        },
+        {
+          "name": "Wafers and biscuits",
+          "text": "The Alionka and Korovka ranges include Alionka biscuits with cranberry and chocolate drops and lemon-flavoured Korovka wafers."
+        },
+        {
+          "name": "Sweets",
+          "text": "Artpassion chocolate spheres with whole hazelnuts or almonds and Felicita Caramello sweets with peanuts."
+        },
+        {
+          "name": "Toffee and hard sweets",
+          "text": "The selection includes classic Toffee De Luxe, hazelnut and chocolate flavours, and individually wrapped hard sweets."
+        }
+      ],
+      "forWhom": ["Confectionery distributors", "Wholesalers", "Retail chains"],
+      "facts": [
+        "Alionka milk chocolate, 85 g per bar, 90 bars per case.",
+        "Korovka lemon wafers, 75 g per pack, 32 packs per case.",
+        "DARX dark chocolate with 75% cocoa, 100 g per bar."
+      ],
+      "keyFigures": ["Alionka milk chocolate, 85 g", "DARX, 75% cocoa"],
+      "howToBuy": {
+        "priceNote": "On request. Specify the brand, product name or code, pack size, number of cases and delivery city."
+      }
+    },
+    "ru": {
+      "title": "Шоколад, вафли и конфеты «Объединённых кондитеров»",
+      "summary": "«Объединённые кондитеры» выпускают шоколад, вафли, печенье и конфеты. Для оптовой закупки через Rai можно выбрать марку и фасовку.",
+      "body": [
+        "Холдинг «Объединённые кондитеры» представляет свои марки в экспортном каталоге Uniconf. В подборке из каталога можно сравнить вкусы и фасовки, а у Rai Family Corp уточнить возможность поставки выбранных позиций в ваш город.",
+        "Количество в коробке указано для расчёта партии. Минимальный объём заказа уточните у Rai по выбранным позициям."
+      ],
+      "products": [
+        {
+          "name": "Шоколад",
+          "text": "Молочный и тёмный шоколад «Алёнка», а также тёмный шоколад DARX, в том числе с содержанием какао 75 %."
+        },
+        {
+          "name": "Вафли и печенье",
+          "text": "В ассортименте марок «Алёнка» и «Коровка» есть печенье «Алёнка» с клюквой и шоколадными каплями и вафли «Коровка» со вкусом лимона."
+        },
+        {
+          "name": "Конфеты",
+          "text": "Шоколадные шарики Artpassion с цельным фундуком или миндалём и конфеты Felicita Caramello с арахисом."
+        },
+        {
+          "name": "Ирис и карамель",
+          "text": "В подборку вошли классический ирис Toffee De Luxe, ирис со вкусом фундука и шоколада, а также карамель в индивидуальной обёртке."
+        }
+      ],
+      "forWhom": ["Дистрибьюторы кондитерских изделий", "Оптовики", "Торговые сети"],
+      "facts": [
+        "Молочный шоколад «Алёнка» по 85 г, в коробке 90 плиток.",
+        "Вафли «Коровка» со вкусом лимона по 75 г, в коробке 32 упаковки.",
+        "Тёмный шоколад DARX с содержанием какао 75 %, плитка 100 г."
+      ],
+      "keyFigures": ["«Алёнка» молочный, 85 г", "DARX, 75 % какао"],
+      "howToBuy": {
+        "priceNote": "По запросу. Укажите марку, название или код позиции, фасовку, количество коробок и город доставки."
+      }
+    }
+  }
+}

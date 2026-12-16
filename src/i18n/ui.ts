@@ -287,7 +287,7 @@ export const ui: Record<'en' | 'ru', Copy> = {
         },
         distributors: {
           title: 'Indian distributors and retail',
-          text: 'Source certified Russian products from one accountable partner in Navi Mumbai, with documents, logistics and marketing support included.',
+          text: 'Choose products for your distribution network or retail chain. Ask our team in Navi Mumbai about documentation, logistics and marketing support.',
           cta: 'See directions',
         },
         institutions: {
@@ -321,7 +321,7 @@ export const ui: Record<'en' | 'ru', Copy> = {
     directions: {
       eyebrow: 'Directions',
       title: 'Products and technologies we bring to India',
-      lead: 'Russian brands and product lines we import, certify and distribute in India.',
+      lead: 'Explore products for the Indian market and contact Rai Family Corp about supply.',
       more: 'Learn more',
       moreProducts: '+{count}',
       all: 'All directions',
@@ -331,9 +331,9 @@ export const ui: Record<'en' | 'ru', Copy> = {
       carousel: { label: 'Directions carousel', prev: 'Previous', next: 'Next' },
       catalog: {
         title: 'All directions',
-        lead: 'Every Russian brand and product line we bring to India, by category and availability.',
+        lead: 'Filter products and technologies by category and availability.',
         description:
-          'Catalogue of Russian products and technologies imported to India by Rai Family Corp: construction materials, equipment, industrial chemicals, agro.',
+          'Browse Rai Family Corp’s B2B catalogue for India, from industrial equipment and fertilisers to confectionery and porcelain.',
         all: 'All',
         showing: 'Showing {count}',
         filters: 'Filters',
@@ -444,7 +444,7 @@ export const ui: Record<'en' | 'ru', Copy> = {
           distributors: {
             title:
               'Indian distributors, retail chains, government bodies and development institutions',
-            text: 'Russian brands and product lines that we import, certify and distribute in India, with technical and safety documents on every direction page.',
+            text: 'Explore products for India by category and availability. Each page lists product examples and links to technical documents where available.',
           },
           manufacturers: {
             title: 'Russian manufacturers',
@@ -558,7 +558,7 @@ export const ui: Record<'en' | 'ru', Copy> = {
         },
         distributors: {
           title: 'Индийские дистрибьюторы и ритейл',
-          text: 'Сертифицированные российские товары от одного ответственного партнёра в Нави-Мумбаи: документы, логистика и маркетинговая поддержка включены.',
+          text: 'Выберите товары для дистрибуции или торговой сети. Обсудите документы, логистику и маркетинговую поддержку с нашей командой в Нави-Мумбаи.',
           cta: 'Смотреть направления',
         },
         institutions: {
@@ -592,7 +592,7 @@ export const ui: Record<'en' | 'ru', Copy> = {
     directions: {
       eyebrow: 'Направления',
       title: 'Товары и технологии, которые мы привозим в Индию',
-      lead: 'Российские бренды и продуктовые линейки, которые мы ввозим, сертифицируем и распространяем в Индии.',
+      lead: 'Выберите продукцию для индийского рынка и обсудите поставку с Rai Family Corp.',
       more: 'Подробнее',
       moreProducts: '+{count}',
       all: 'Все направления',
@@ -602,9 +602,9 @@ export const ui: Record<'en' | 'ru', Copy> = {
       carousel: { label: 'Лента направлений', prev: 'Назад', next: 'Вперёд' },
       catalog: {
         title: 'Все направления',
-        lead: 'Все российские бренды и линейки, которые мы привозим в Индию: по категориям и наличию.',
+        lead: 'Выберите категорию и отфильтруйте товары и технологии по наличию.',
         description:
-          'Каталог российских товаров и технологий, которые Rai Family Corp ввозит в Индию: стройматериалы, оборудование, промышленная химия, агро.',
+          'B2B-каталог Rai Family Corp для Индии. Оборудование, стройматериалы, удобрения, кондитерские изделия, фарфор и другие направления.',
         all: 'Все',
         showing: 'Показано {count}',
         filters: 'Фильтры',
@@ -718,7 +718,7 @@ export const ui: Record<'en' | 'ru', Copy> = {
           },
           distributors: {
             title: 'Индийские дистрибьюторы, ритейл, госструктуры и институты развития',
-            text: 'Российские бренды и линейки, которые мы ввозим, сертифицируем и распространяем в Индии, с техническими документами на странице каждого направления.',
+            text: 'Выберите продукцию для индийского рынка по категории и наличию. На страницах направлений собраны примеры продукции и доступные технические документы.',
           },
         },
         links: { distributors: 'Каталог направлений' },

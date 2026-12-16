@@ -1,0 +1,16 @@
+{
+  "order": 60,
+  "tone": "surface",
+  "i18n": {
+    "en": {
+      "name": "Tableware and décor",
+      "lead": "Tea and coffee sets, tableware and decorative porcelain for distributors, gift shops and corporate buyers. Ask Rai Family Corp about a collection, the pieces in a set or gift packaging.",
+      "description": "Porcelain tableware, decorative pieces and gifts for India. Contact Rai Family Corp to enquire about collections, sets and packaging."
+    },
+    "ru": {
+      "name": "Посуда и декор",
+      "lead": "Чайные и кофейные сервизы, столовая посуда и декоративный фарфор для дистрибьюторов, магазинов подарков и корпоративных закупщиков. В Rai Family Corp можно уточнить состав набора и варианты упаковки для выбранной коллекции.",
+      "description": "Фарфоровая посуда, декор и подарки для индийского рынка. Уточните у Rai Family Corp состав сервиза, коллекцию и подарочную упаковку."
+    }
+  }
+}

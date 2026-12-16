@@ -1,0 +1,91 @@
+{
+  "order": 160,
+  "brand": "Imperial Porcelain",
+  "category": "tableware",
+  "status": "coming",
+  "published": true,
+  "audiences": [],
+  "source": "Imperial Porcelain Manufactore",
+  "featured": false,
+  "manufacturer": {
+    "name": "Imperial Porcelain Factory",
+    "city": "Saint Petersburg",
+    "founded": 1744
+  },
+  "howToBuy": null,
+  "documents": [
+    {
+      "label": "Catalogue selection 2026 (EN)",
+      "url": "/docs/imperial-porcelain/Imperial-Porcelain-Selection-2026-en.pdf",
+      "type": "catalogue"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "title": "Imperial Porcelain tableware and gifts",
+      "summary": "The Imperial Porcelain Factory in St Petersburg makes tea and coffee sets, tableware, decorative porcelain and gift sets.",
+      "body": [
+        "Founded in St Petersburg in 1744, the Imperial Porcelain Factory produces hard-paste porcelain, soft-paste porcelain and bone china in Russia. The catalogue selection illustrates collections and shapes for table settings and gifts.",
+        "To ask about potential supply through Rai Family Corp, specify the collection, shape or item number, pieces per set, quantity and packaging."
+      ],
+      "products": [
+        {
+          "name": "Tea and coffee sets",
+          "text": "The Cobalt Net collection includes tea and coffee services. The Julia shape is one example."
+        },
+        {
+          "name": "Tableware",
+          "text": "Belvedere includes plates and sauce boats. Baikal includes tea ware and serving pieces in the Tulip shape."
+        },
+        {
+          "name": "Gift sets",
+          "text": "L’Art des Fleurs pairs cups and saucers with matching floral gift boxes."
+        },
+        {
+          "name": "Decorative porcelain",
+          "text": "The animal sculpture collection includes polar bears, dogs, cats and birds."
+        }
+      ],
+      "forWhom": ["Tableware distributors", "Gift shops", "Corporate procurement teams"],
+      "facts": [
+        "The Baikal collection includes a 600 ml teapot in the Tulip shape.",
+        "The Baikal tea pair on the Tulip shape consists of a 250 ml cup and a saucer.",
+        "The factory offers branded gift boxes and bags."
+      ],
+      "keyFigures": ["St Petersburg, Russia", "Founded in 1744"]
+    },
+    "ru": {
+      "title": "Императорский фарфор для сервировки и подарков",
+      "summary": "Императорский фарфоровый завод в Санкт-Петербурге выпускает чайные и кофейные сервизы, столовую посуду, декоративный фарфор и подарочные наборы.",
+      "body": [
+        "Императорский фарфоровый завод основан в Санкт-Петербурге в 1744 году. Завод выпускает в России изделия из твёрдого, мягкого и костяного фарфора. В подборке из каталога можно сравнить коллекции и формы для сервировки и подарков.",
+        "Чтобы уточнить возможность поставки через Rai Family Corp, укажите коллекцию, форму или артикул, состав набора, тираж и упаковку."
+      ],
+      "products": [
+        {
+          "name": "Чайные и кофейные сервизы",
+          "text": "В коллекции «Кобальтовая сетка» есть чайные и кофейные сервизы. Один из примеров - сервиз на форме «Юлия»."
+        },
+        {
+          "name": "Столовая посуда",
+          "text": "В коллекции «Бельведер» представлены тарелки и соусники, в коллекции «Байкал» - чайная посуда и предметы сервировки на форме «Тюльпан»."
+        },
+        {
+          "name": "Подарочные наборы",
+          "text": "В наборах L’Art des Fleurs чашки с блюдцами дополнены подарочными коробками с цветочным рисунком в тон посуде."
+        },
+        {
+          "name": "Декоративный фарфор",
+          "text": "Среди примеров анималистической скульптуры - фигурки белых медведей, собак, кошек и птиц."
+        }
+      ],
+      "forWhom": ["Дистрибьюторы посуды", "Магазины подарков", "Корпоративные закупщики"],
+      "facts": [
+        "В коллекции «Байкал» есть чайник объёмом 600 мл на форме «Тюльпан».",
+        "Чайная пара «Байкал» на той же форме включает чашку на 250 мл и блюдце.",
+        "Завод предлагает фирменные подарочные коробки и пакеты."
+      ],
+      "keyFigures": ["Санкт-Петербург, Россия", "Завод основан в 1744 году"]
+    }
+  }
+}
